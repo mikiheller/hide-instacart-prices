@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Hide Instacart Prices",
+  "version": "1.0",
+  "description": "Hides prices on Instacart for a stress-free browsing experience",
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": ["*://*.instacart.com/*"],
+      "css": ["content.css"],
+      "run_at": "document_start"
+    }
+  ]
+}
